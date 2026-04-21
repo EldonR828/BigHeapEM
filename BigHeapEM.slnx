@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="BigHeapEM/BigHeapEM.vcxproj" Id="ec6df6ae-6364-4c0a-8113-26a4a615c10c" />
+</Solution>
